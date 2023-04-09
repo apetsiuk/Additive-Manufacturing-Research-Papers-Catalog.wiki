@@ -20,6 +20,16 @@
 - Reinforced FDM: multi-axis filament alignment with controlled anisotropic strength, ACM Transactions on Graphics 2020, https://doi.org/10.1145/3414685.3417834.
 - Fabrication sequence optimization for minimizing distortion in multi-axis additive manufacturing, Wangm Keulen, Wu, 2023. https://doi.org/10.1016/j.cma.2023.115899.
 
+---
+
+# Layer batching
+
+- NozMod: Nozzle Modification for Efficient FDM 3D Printing. Daphna Kaplan, Shir Rorberg, Mirela Ben Chen, and Yoav Sterman, 2022. https://doi.org/10.1145/3559400.3561999
+
+
+
+
+
 
 
 
