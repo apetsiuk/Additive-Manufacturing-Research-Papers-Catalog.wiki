@@ -1,0 +1,5 @@
+# Multi-material
+
+- ITIL: Interlaced Topologically Interlocking Lattice for continuous dual-material extrusion. **Tim Kuipers**, Renbo Su, Jun Wu, Charlie C.L. Wang, Additive Manufacturing 2021. https://doi.org/10.1016/j.addma.2021.102495.
+- Bonding between silicones and thermoplastics using 3D-printed mechanical interlocking. Lars Rossing, Rob B.N. Scharff, Bryan Chömpff, Charlie C.L. Wang, [**Eugeni L. Doubrovski**](https://scholar.google.com/citations?user=doZGnDYAAAAJ&hl=en&oi=sra), Materials & Design 2020. https://doi.org/10.1016/j.matdes.2019.108254.
+- A Framework for Adaptive Width Control of Dense Contour-Parallel Toolpaths in Fused Deposition Modeling. Tim Kuipers, Eugeni L. Doubrovski, Jun Wu, Charlie C.L. Wang, Computer-Aided Design 2020. https://doi.org/10.1016/j.cad.2020.102907.
