@@ -4,6 +4,23 @@
 - Bonding between silicones and thermoplastics using 3D-printed mechanical interlocking. Lars Rossing, Rob B.N. Scharff, Bryan Chömpff, Charlie C.L. Wang, [**Eugeni L. Doubrovski**](https://scholar.google.com/citations?user=doZGnDYAAAAJ&hl=en&oi=sra), Materials & Design 2020. https://doi.org/10.1016/j.matdes.2019.108254.
 - A Framework for Adaptive Width Control of Dense Contour-Parallel Toolpaths in Fused Deposition Modeling. Tim Kuipers, Eugeni L. Doubrovski, **Jun Wu**, Charlie C.L. Wang, Computer-Aided Design 2020. https://doi.org/10.1016/j.cad.2020.102907.
 
+
+https://www.instructables.com/Origami-Lantern-3D-Printing-on-Paper/
+
+https://3dprintingindustry.com/news/students-redesign-london-train-station-with-multi-material-3d-printing-technology-187449/
+
+https://3dprint.com/293683/3d-printing-news-briefs-8-27-22/
+
+https://www.sciencedirect.com/science/article/abs/pii/S0010448522001300
+
+https://www.sciencedirect.com/science/article/pii/S2095809922000054
+
+https://www.nature.com/articles/d41586-019-03408-4
+
+
+
+
+
 ---
 
 # Topology optimization
